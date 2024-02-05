@@ -1,5 +1,3 @@
-# Installing MS-DOS
-
 In the following, we will do the installation from virtual floppy disks, getting as close as possible to the real experience here. You'll have to imagine jockeying floppy disks and the screeching sound of the floppy drive while moving it's heads.
 
 ## Prerequisite
