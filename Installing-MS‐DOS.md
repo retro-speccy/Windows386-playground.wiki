@@ -4,7 +4,7 @@ In the following, we will do the installation from virtual floppy disks, getting
 
 ### MS-DOS installation floppy disk image
 
-Version 3.30 will be great, as this vesrion of MS-DOS adds support for 1.44'' floppy drives and extended hard drive partitions. The installer fits on a single 360kB floppy disk!
+Version 3.30 will be great, as this version of MS-DOS adds support for 1.44'' floppy drives and extended hard drive partitions. The installer fits on a single 360kB floppy disk!
 
 Also, Windows/386 requires 3.30 as a minimum version of MS-DOS.
 
