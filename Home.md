@@ -16,6 +16,6 @@ Further reading:
 
 1. [Genesis of the Virtual PC](https://github.com/retro-speccy/Windows386-playground/wiki/Genesis-of-the-Virtual-PC)
 2. [MS-DOS](https://github.com/retro-speccy/Windows386-playground/wiki/Installing-MS%E2%80%90DOS)
-3. [Windows/386](win211386-setup.md)
+3. [Windows/386](https://github.com/retro-speccy/Windows386-playground/wiki/Installing-Windows-386)
 4. useit.md
 
