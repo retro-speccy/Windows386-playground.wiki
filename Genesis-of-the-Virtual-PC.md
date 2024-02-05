@@ -1,4 +1,4 @@
-# Steps to get a virtual retro PC running with Qemu
+## Steps to get a virtual retro PC running with **Qemu**
 
 To incarnate a virtual retro i386-based PC on your current PC (called the host), you will need an emulator. QEMU will be used in the following, which has to be installed first.
 
@@ -57,4 +57,4 @@ Before beginning to install MS-DOS and Windows/386, let's switch the virtual PC 
 
 # Next step
 
-[Now it's time to install MS-DOS!](msdos330-setup.md)
+[Now it's time to install MS-DOS!](https://github.com/retro-speccy/Windows386-playground/wiki/Installing-MS%E2%80%90DOS)
