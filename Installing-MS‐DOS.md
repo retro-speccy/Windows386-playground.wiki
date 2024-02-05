@@ -78,4 +78,4 @@ Now quit the emulator and go on to the next step.
 
 # Next step
 
-[Now it's time to install Windows/386!](win211386-setup.md)
+[Now it's time to install Windows/386!](https://github.com/retro-speccy/Windows386-playground/wiki/Installing-Windows-386)
