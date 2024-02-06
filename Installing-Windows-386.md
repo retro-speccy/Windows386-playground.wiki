@@ -12,9 +12,7 @@ Download e.g. from [winworldpc.com](https://winworldpc.com/product/windows-20/wi
 
 Start up your DOS-PC, put the first disc into the virtual floppy drive and get ablazed by Microsoft's flashy Windows/386 installer!
 
-We will start up the virtual PC without the first floppy disc already inserted. The Windows/386 install floppies are not bootable, but are intended to be be run from MS-DOS. The PC would attempt to start from the floppy if it would have been inserted before startup.
-
-To prevent the PC from trying to boot from the floppy disc, change the boot order (see command line option in the command below):
+We will start up the virtual PC with the first floppy disc already inserted. The Windows/386 install floppies are not bootable, but are intended to be be run from MS-DOS. To prevent the PC from trying to boot from the floppy disc, change the boot order (see command line option in the command below):
 
 ```bash
 qemu-system-i386 -machine type=isapc -cpu base -m 16M -k de \
