@@ -1,8 +1,4 @@
-Welcome to the Windows386-playground wiki!
-
-## Introduction
-
-### What is Windows/386?
+## What is Windows/386?
 
 A flavour of Windows 2.1x and the first Windows to use the protected mode features of the then new 386 processor. It was the first to offer parallel execution of applications in virtual 8086-mode offering 640k memory for each application, thus being the first version offering real usability.
 
