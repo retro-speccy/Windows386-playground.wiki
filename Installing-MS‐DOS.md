@@ -56,7 +56,7 @@ Partition and format the second hard disc by entering the following commands at 
 - `format d:` *Y, Enter*
 - `label d:` *DRIVE_D*
 
-As a last step of making yourself comfortable on your retro PC, we will make the startup screen nicer and display current working diectory in the prompt. For this we will use the editor *edlin* which is shipped with MS-DOS. This editor is a very basic one, with a line-oriented user interface. You first type in the line number you want to manipulate folloed by a one letter command (no letter means edit):
+As a last step of making yourself comfortable on your retro PC, we will make the startup screen nicer and display the current working diectory in the prompt. For this we will use the editor *edlin* which is shipped with MS-DOS. This editor is a very basic one, sporting a line-oriented user interface. You first type in the line number you want to manipulate followed by a one letter command (no letter means edit):
 
 `edlin autoexec.bat`
 
