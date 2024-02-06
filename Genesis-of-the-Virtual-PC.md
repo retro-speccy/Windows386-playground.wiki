@@ -1,6 +1,6 @@
 ## Steps to get a virtual retro PC running with **Qemu**
 
-To incarnate a virtual retro i386-based PC on your current PC (called the host), you will need an emulator. QEMU will be used in the following, which has to be installed first.
+To incarnate a virtual retro i386-based PC on your current PC (called the host), you will need an emulator. We will use the virtualization software QEMU in the following, which has to be installed first on your host PC.
 
 ## Download and install on your host machine
 
@@ -10,9 +10,11 @@ i386 support is dropped from v8.0 on, make sure you get the latest v7.x:
 
 * [Install Qemu v7.x](https://www.qemu.org)
 
+Navigate to the Releases list on the webpage above and follow the installation instructions.
+
 ## Setup virtual hard disks of the retro PC
 
-We will put two fairly large (for 1986), 32 megabytes hard disks into the retro PC. 32MB is the maximum size MS-DOS 3.30, the operating system we will install later, can handle.
+We will put two fairly large (for 1986 standards), 32 megabytes hard disks into the retro PC. 32MB is the maximum size MS-DOS 3.30, the operating system we will install later, can handle.
 
 The contents of the hard drives will be saved into one big image file, holding the raw data as a real hard disk would do. QEMU will read the contents of that image file and emulate a hard disk.
 
