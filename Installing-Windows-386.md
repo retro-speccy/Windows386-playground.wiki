@@ -26,7 +26,7 @@ qemu-system-i386 -machine type=isapc -cpu base -m 16M -k de \
                  -monitor stdio \
                  -drive file=drive_c.img,driver=raw,index=0,media=disk \
                  -drive file=drive_d.img,driver=raw,index=1,media=disk \
-                 -floppy file=/path/to/windows/setup/floppy1.img
+                 -floppy file=/path/to/windows/setup/Disk1.img,if=floppy,index=0,readonly=on
 ```
 
 ```bash
