@@ -76,7 +76,7 @@ Now the big moment has arrived! Test Windows/386 by typing the following command
 ```bash
 cd win386
 win386
-```bash
+```
 
 ## Next step
 
