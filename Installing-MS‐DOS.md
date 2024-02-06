@@ -51,12 +51,12 @@ To complete the installation of MS-DOS, switch off the virtual PC (`(qemu) quit`
 
 ## Finalizing
 
-Partition and format the second disc by entering the following commands at the MS-DOS prompt:
+Partition and format the second hard disc by entering the following commands at the MS-DOS prompt:
 - `fdisk` *5, 1, 1, Y, Enter*
 - `format d:` *Y, Enter*
 - `label d:` *DRIVE_D*
 
-As a last step of making yourself comfortable on your retro PC, we will make the startup screen nicer and display current working diectory in prompt. For this we will use the editor *edlin* which is shipped with MS-DOS. This editor is a very basic one, with line-oriented user interface. You first type in the line number you want to manipule and the one letter command (no letter means edit):
+As a last step of making yourself comfortable on your retro PC, we will make the startup screen nicer and display current working diectory in the prompt. For this we will use the editor *edlin* which is shipped with MS-DOS. This editor is a very basic one, with a line-oriented user interface. You first type in the line number you want to manipulate folloed by a one letter command (no letter means edit):
 
 `edlin autoexec.bat`
 
@@ -73,6 +73,8 @@ check if your yew autoexec.bat looks right
 *e*
 
 Now quit the emulator and go on to the next step.
+
+*q, Enter*
 
 # Next step
 
