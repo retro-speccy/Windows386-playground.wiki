@@ -32,10 +32,12 @@ C:\>a:
 A:\>setup
 ```
 
-1. disk: Setup, Displays 1
-2. disk: Displays 2, Utilities 1
-3. disk: Utilities 2, Fonts
-4. disk: Applications
+Windows/386 has been shipped on four disks. In the downloaded image, the disks are just named 1, 2, 3 and 4, however, Microsoft's flashy Windows/386 installer references them by name. On the real disks, this has been printed on the label. The following table will give you a hand in case you do not own a real copy of Windows/386:
+
+1. Disc: Setup, Displays 1
+1. Disc: Displays 2, Utilities 1
+1. Disc: Utilities 2, Fonts
+1. Disc: Applications
 
 ### How to change floppy discs
 
