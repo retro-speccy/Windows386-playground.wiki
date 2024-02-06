@@ -1,4 +1,4 @@
-In the following, as with MS-DOS, we will do the installation from virtual floppy disks, getting as close to the real experience here. You'll again have to imagine jockeying floppy disks and the screeching sound of the floppy drive while moving it's heads.
+In the following, as with MS-DOS, we will do the installation from virtual floppy discs, getting as close to the real experience here. You'll again have to imagine jockeying floppy discs and the screeching sound of the floppy disc drive while moving it's heads.
 
 ## Prerequisites
 
@@ -32,7 +32,7 @@ C:\>a:
 A:\>setup
 ```
 
-Windows/386 has been shipped on four disks. In the downloaded image, the disks are just named 1, 2, 3 and 4, however, Microsoft's flashy Windows/386 installer references them by name. On the real disks, this has been printed on the label. The following table will give you a hand in case you do not own a real copy of Windows/386:
+Windows/386 has been shipped on four disks. In the downloaded image, the disks are just named 1, 2, 3 and 4. However, Microsoft's flashy Windows/386 installer references them by name. On the real disks, this has been printed on the label. The following table will give you a hand in case you do not own a real copy of Windows/386:
 
 1. Disc: Setup, Displays 1
 1. Disc: Displays 2, Utilities 1
@@ -77,8 +77,8 @@ To make changes effective, reboot your virtual PC by entering the following at t
 Now the big moment has arrived! Test Windows/386 by typing the following commands at the MS-DOS prompt:
 
 ```bash
-cd win386
-win386
+cd win386⏎
+win386⏎
 ```
 
 ## Next step
