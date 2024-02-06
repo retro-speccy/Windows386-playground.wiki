@@ -66,9 +66,9 @@ As a last step of making yourself comfortable on your retro PC, we will make the
 
 *1i, echo off, Ctrl-C*
 
-*l* (list)
+check if your new autoexec.bat looks right
 
-check if your yew autoexec.bat looks right
+*l* (list)
 
 *e*
 
